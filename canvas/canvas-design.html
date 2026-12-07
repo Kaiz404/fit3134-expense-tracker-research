@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MVP Vertical Summary · Ledger Cartography</title>
+<style>
+/* LEDGER CARTOGRAPHY, poster cut. The sheet is a ruled account page read from across a room:
+   one idea per zone, the answer first, at most five items per list, nothing below 16px.
+   Red ink marks only the selected startup, the rubric codes and our gap.
+   Fonts (OFL, ./canvas-design-fonts): Gloock display, Instrument Sans text, IBM Plex Mono figures and markers. */
+@font-face{font-family:"Gloock";src:url("canvas-design-fonts/Gloock-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"Instrument Sans";src:url("canvas-design-fonts/InstrumentSans-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
+@font-face{font-family:"Instrument Sans";src:url("canvas-design-fonts/InstrumentSans-Bold.ttf") format("truetype");font-weight:700;font-style:normal}
+@font-face{font-family:"Instrument Sans";src:url("canvas-design-fonts/InstrumentSans-Italic.ttf") format("truetype");font-weight:400;font-style:italic}
+@font-face{font-family:"Plex Mono";src:url("canvas-design-fonts/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"Plex Mono";src:url("canvas-design-fonts/IBMPlexMono-Bold.ttf") format("truetype");font-weight:700}
+:root{color-scheme:light;--paper:#f4efe3;--wash:#ebe3d0;--ink:#1d2924;--mute:#4c5650;--rule:#c9cdbd;--red:#b0302a;--desk:#2b302d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font:400 18px/1.3 "Instrument Sans",sans-serif;overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.stage{padding:24px max(14px,2vw);display:flex;justify-content:center}
+.box{position:relative;flex:none}
+.sheet{position:absolute;top:0;left:0;width:420mm;height:297mm;background:var(--paper);padding:22px 36px 20px 70px;display:grid;grid-template-rows:auto auto auto 1fr auto;gap:12px;transform-origin:0 0;box-shadow:0 4px 30px rgba(0,0,0,.45);overflow:hidden}
+.sheet::before{content:"";position:absolute;top:22px;bottom:20px;left:50px;width:4px;border-left:1px solid var(--red);border-right:1px solid var(--red);opacity:.85}
+@page{size:420mm 297mm;margin:0}
+@media print{body{background:var(--paper)}.stage{padding:0;display:block}.box{width:auto!important;height:auto!important}.sheet{position:relative;transform:none!important;box-shadow:none}}
+.rel{position:relative}
+.mk{position:absolute;left:-70px;width:44px;text-align:right;font:700 18px/1 "Plex Mono",monospace;color:var(--red);letter-spacing:-.02em}
+/* title block */
+.tb{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;border-bottom:3px double var(--ink)}
+.tb .a{font:700 19px/1.2 "Instrument Sans"}
+.tb .c{font:400 30px/1 "Gloock",serif}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.sel{background:var(--wash);border-top:4px solid var(--red);padding:12px 22px 14px;display:flex;flex-direction:column;gap:8px}
+.lbl{font:700 16px/1.2 "Plex Mono",monospace;color:var(--red)}
+h1{font:400 58px/.95 "Gloock",serif;letter-spacing:-.015em;margin:0}
+.liner{font-size:24px;line-height:1.22;margin:0;letter-spacing:-.008em}
+.why{font-size:17px;line-height:1.3;margin:auto 0 0;color:var(--mute)}
+.why b{color:var(--ink)}
+.prob{display:flex;flex-direction:column;gap:8px}
+h2{font:400 28px/1.05 "Gloock",serif;margin:0;letter-spacing:-.005em}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:0 0}
+.flow .row{display:contents}
+.src{height:28px;padding:0 10px;border:1.5px solid var(--ink);display:flex;align-items:center;gap:9px;font-size:17px;white-space:nowrap;margin-bottom:5px}
+.src i{font:700 15px "Plex Mono",monospace;color:var(--red);font-style:normal}
+.arr{height:28px;display:flex;align-items:center;margin-bottom:6px}
+.arr::before{content:"";flex:1;border-top:1.5px solid var(--ink)}
+.arr::after{content:"";border:5px solid transparent;border-left:8px solid var(--ink)}
+.silo{height:28px;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;font-size:17px;white-space:nowrap;margin-bottom:6px;padding-left:4px}
+.silo b{font-weight:400;color:var(--mute);font-size:16px}
+.gapline{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.gap{background:var(--ink);color:var(--paper);padding:9px 14px 11px;font-weight:700;font-size:19px;line-height:1.2;box-shadow:inset 0 -5px 0 var(--red)}
+.stat{display:flex;align-items:baseline;gap:10px}
+.stat b{font:700 40px/1 "Plex Mono",monospace;letter-spacing:-.03em}
+.stat span{font-size:16px;line-height:1.25;color:var(--mute)}
+/* schedule */
+.sch{display:grid;grid-template-columns:128px repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:3px double var(--ink)}
+.sch>div{padding:7px 12px;border-top:1px solid var(--rule);font-size:17px;line-height:1.28}
+.sch>.h{border-top:0;padding-top:8px;padding-bottom:6px}
+.sch>.rl{padding-left:0;padding-right:6px;font-weight:700;font-size:17px;line-height:1.2}
+.sch>.rl .sub{display:block;font-weight:400;font-size:16px;color:var(--mute);margin-top:4px}
+.sch>.m{background:var(--wash)}
+.sch>.h.m{box-shadow:inset 0 4px 0 var(--red)}
+.tag{font:400 16px/1.2 "Plex Mono",monospace;color:var(--mute)}
+.m .tag{color:var(--red)}
+.sch h3{font:400 32px/1 "Gloock",serif;margin:5px 0 0;letter-spacing:-.01em}
+.sch p{margin:0}
+.sch p+p{margin-top:4px}
+.k{font-weight:700}
+.q{font-style:italic;color:var(--mute);font-size:16px}
+.big{font:700 32px/1 "Plex Mono",monospace;letter-spacing:-.035em;display:block;margin:6px 0 6px;white-space:nowrap}
+.m .big{color:var(--red)}
+.val{font-size:16px;color:var(--mute)}
+/* insight band */
+.low{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:30px}
+.low h2{font-size:24px;margin-bottom:8px}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr) 3.3em;gap:4px 12px;align-items:center;font-size:17px}
+.bar{height:16px;background:var(--rule)}
+.bar.top{background:var(--ink)}
+.bars .v{font:700 17px "Plex Mono",monospace;text-align:right}
+.note{font-size:16px;color:var(--mute);margin:10px 0 0;line-height:1.28}
+.six{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.six .dots{display:flex;gap:6px}
+.six .dots i{width:20px;height:20px;border-radius:50%;border:2px solid var(--ink)}
+.six .dots i.f{background:var(--ink)}
+.six b{font:700 34px/1 "Plex Mono",monospace;letter-spacing:-.03em}
+.six span{font-size:17px;line-height:1.2}
+.heard{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.heard li{font-size:17px;line-height:1.25;border-top:1px solid var(--rule);padding-top:4px}
+.heard li b{font-family:"Plex Mono",monospace;color:var(--red);margin-right:6px}
+.take{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.take li{font-size:17px;line-height:1.27}
+.take li b{margin-right:5px}
+.us{background:var(--ink);color:var(--paper);padding:11px 14px 13px;box-shadow:inset 0 -5px 0 var(--red)}
+.us strong{display:block;font:400 22px/1.1 "Gloock",serif;margin-bottom:4px}
+.us span{font-size:17px;line-height:1.28}
+/* sources */
+.srcs{font-size:14px;color:var(--mute);border-top:1px solid var(--rule);padding-top:6px;line-height:1.3}
+.srcs b{color:var(--ink);font-family:"Plex Mono",monospace}
+</style>
+</head>
+<body>
+<div class="stage"><div class="box" id="box"><div class="sheet" id="sheet">
+
+<header class="tb"><span class="a">FIT3134 Assessment 1: Vertical summary</span><span class="c">Team MVP</span></header>
+
+<section class="hero">
+ <div class="sel rel">
+  <span class="mk" style="top:16px">1</span>
+  <span class="lbl">Selected startup</span>
+  <h1>Monarch Money</h1>
+  <p class="liner">Monarch puts every bank, card and investment account in one paid, ad-free app, so you and your partner can see where your money goes and plan it.</p>
+  <p class="why"><b>Why it works:</b> built by Mint's first product manager; subscribers grew 20&times; in the year after Mint's shutdown was announced (CEO, CNBC 2025).</p>
+ </div>
+ <div class="prob">
+  <h2>The problem: every wallet tracks only itself</h2>
+  <div class="flow" id="flow"></div>
+  <div class="gapline">
+   <div class="stat"><b>538</b><span>e-payments per<br>Malaysian, 2025 (BNM)</span></div>
+   <div class="gap">No Malaysian app joins bank and e-wallet spend</div>
+  </div>
+ </div>
+</section>
+
+<section class="sch rel" id="sch" aria-label="Monarch and three related players compared"></section>
+
+<section class="low">
+ <div>
+  <h2>Top complaints: price and sync</h2>
+  <div class="bars" id="bars"></div>
+  <p class="note">Share of 2,511 negative reviews, 12 tracker apps, Dec 2026. Price is ~13% after a hand check.</p>
+ </div>
+ <div>
+  <h2>Our interviews: half feel the pain</h2>
+  <div class="six"><div class="dots" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i></div><b>3/6</b><span>Monash Malaysia<br>students, Dec 2026</span></div>
+  <ul class="heard" id="heard"></ul>
+ </div>
+ <div>
+  <h2>What we take from them</h2>
+  <ul class="take" id="take"></ul>
+ </div>
+</section>
+
+<footer class="srcs" id="foot"></footer>
+
+</div></div></div>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const flows=[["Maybank card","MAE","Maybank only"],["Touch 'n Go","GOfinance","in-wallet only"],["ShopeePay","Orders","no budget*"],["GrabPay","Receipts","rides, food*"],["Cash","Nothing","forgotten"]];
+$('flow').innerHTML=flows.map((f,i)=>`<div class="src"><i>${'abcde'[i]}</i>${esc(f[0])}</div><div class="arr"></div><div class="silo">${esc(f[1])}<b>${esc(f[2])}</b></div>`).join('');
+
+/* one column per player, one row per rubric criterion; every number keeps its date or caveat */
+const P=[
+ {m:1,tag:"Selected · Global, US",name:"Monarch Money",
+  pr:["Money is scattered; free Mint lived on ads and shut (2024).","One paid, ad-free app for 13,000+ institutions.","“A free personal finance app is simply not a viable business.” CEO, 2023"],
+  us:["Mass-affluent US couples, households.","The user, US$99.99/yr."],
+  kf:"All accounts in one dashboard",big:"~US$100M ARR",val:"1M+ members, Oct 2026. Company-wide figures."},
+ {tag:"Global, US",name:"Copilot Money",
+  pr:["Apps repeat tagging mistakes, so users re-tag by hand.","A per-user model that learns from every fix.","Other apps “never felt smart.” Founder, 2020"],
+  us:["US iPhone users, 10 accounts on average (2024).","The user, US$95–109/yr."],
+  kf:"Categories that learn from fixes",big:"½ the re-tagging",val:"100K+ paying subscribers, profitable (company, Mar 2024)."},
+ {tag:"Regional, Vietnam / SEA",name:"Money Lover",
+  pr:["No good phone tool to log everyday spending.","Fast entry into many wallets, optional bank linking.","Founder “couldn't find a good mobile tool.” 2018"],
+  us:["Mass-market phone users across SEA.","Upgraders, RM8.90–12.90/mo or RM49.90+ once."],
+  kf:"Fast entry, many wallets",big:"~8.9M installs",val:"Google Play, Dec 2026; 4.5★ from 208K. No revenue published."},
+ {tag:"Local, Malaysia",name:"MAE by Maybank",
+  pr:["Customers can't see where the month's money went.","Expenses tab auto-sorts Maybank spend; cash by hand.","Other spending “has to be added manually.” StashAway MY, 2026"],
+  us:["Maybank customers, students included.","Nobody: Maybank funds it (our inference)."],
+  kf:"Auto-categories in the bank app",big:"14.0M installs",val:"Google Play, Dec 2026; used by 44% of e-wallet users (Ipsos, 2025)."}];
+const rows=[
+ ["2","","",p=>`<span class="tag">${esc(p.tag)}</span><h3>${esc(p.name)}</h3>`,'h'],
+ ["2a","Problem and solution","with evidence",p=>`<p><span class="k">Problem:</span> ${esc(p.pr[0])}</p><p><span class="k">Solution:</span> ${esc(p.pr[1])}</p><p class="q">${esc(p.pr[2])}</p>`],
+ ["2b","User and payer","who uses, who pays",p=>`<p><span class="k">User:</span> ${esc(p.us[0])}</p><p><span class="k">Pays:</span> ${esc(p.us[1])}</p>`],
+ ["2c","Key feature","and measurable value",p=>`<p class="k">${esc(p.kf)}</p><span class="big">${esc(p.big)}</span><p class="val">${esc(p.val)}</p>`]];
+$('sch').innerHTML=rows.map(r=>`<div class="rl rel${r[4]?' h':''}"><span class="mk" style="top:${r[4]?13:11}px">${r[0]}</span>${esc(r[1])}${r[2]?`<span class="sub">${esc(r[2])}</span>`:''}</div>`+P.map(p=>`<div class="${[r[4]||'',p.m?'m':''].join(' ').trim()}">${r[3](p)}</div>`).join('')).join('');
+
+const bars=[["Price, “paying to save”",18],["Bank sync breaks",13],["Bugs and crashes",11],["Too complex",5],["Poor support",5]];
+const mx=Math.max(...bars.map(b=>b[1]));
+$('bars').innerHTML=bars.map((b,i)=>`<span>${esc(b[0])}</span><div><div class="bar${i<2?' top':''}" style="width:${b[1]/mx*100}%"></div></div><span class="v">${b[1]}%</span>`).join('');
+
+const heard=[["P4","“So hard to keep consistent.” Would pay RM5–10/mo."],["P6","“Wasn't very accurate.” Paid a forgotten subscription for a year."],["P2","Much TNG spend lands in Others; one dashboard feels unsafe (paraphrased)."]];
+$('heard').innerHTML=heard.map(h=>`<li><b>${esc(h[0])}</b>${esc(h[1])}</li>`).join('');
+
+const take=[["Charge the user, not advertisers:","Mint shut despite 3.6M monthly users (2021); paid apps grow."],["Make capture effortless:","sync failures and wrong tags drive complaints."]];
+$('take').innerHTML=take.map(t=>`<li><b>${esc(t[0])}</b>${esc(t[1])}</li>`).join('')+`<li class="us"><strong>Our gap: one ledger for banks and e-wallets</strong><span>No Malaysian player covers it. BNM open finance makes big banks show other accounts from Jan 2028: the window is now.</span></li>`;
+
+$('foot').innerHTML=`<b>Sources</b> (URLs in research/): Dealroom 2026; CNBC 2025; TechCrunch 2020–24; copilot.money; Vietcetera 2018; Google Play; App Store; Ipsos 2025; StashAway MY; BNM 2025–26. *Our observation. Reviews, interviews: Team MVP.`;
+
+const sheet=$('sheet'),box=$('box'),stage=box.parentElement;
+const fit=()=>{const cs=getComputedStyle(stage),w=stage.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);const s=Math.min(1,w/sheet.offsetWidth);sheet.style.transform=`scale(${s})`;box.style.width=sheet.offsetWidth*s+'px';box.style.height=sheet.offsetHeight*s+'px'};
+new ResizeObserver(fit).observe(stage);
+}
+</script>
+</body>
+</html>
