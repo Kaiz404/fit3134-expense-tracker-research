@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker Vertical</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: architect monograph, calm and exact; a briefing for teammates.
+   IDEA: a site plan of where a student's money leaks, drawn like a building section.
+   PICTURE: five payment sources flowing into five sealed silos, versus one ledger.
+   COLOUR and TYPE: white, black, concrete planes, safety yellow on the one opening; Hanken Grotesk.
+   LAYOUT: modest title, wide margins, one big drawing per band, tables kept tight. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111110,#ecebe7);--mute:light-dark(#5c5c58,#a5a49e);--con:light-dark(#d8d8d4,#2c2c2a);--con2:light-dark(#eeeeeb,#232321);--line:light-dark(#111110,#ecebe7);--y:#ffe600;--yi:#111110}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.con{background:var(--con2)}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:700;margin:0 0 14px;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(24px,2.6vw,32px);line-height:1.1;font-weight:700;margin:0 0 8px;text-wrap:balance}
+.lead{font-size:17px;color:var(--mute);max-width:62ch;margin:0 0 24px}
+.small{font-size:13px;color:var(--mute)}
+nav.scroll{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--con);font-size:14px}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap;flex:none}nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
+html{scroll-padding-top:60px}
+/* hero diagram */
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1.1fr);gap:0;align-items:stretch;margin-top:8px}
+.col{display:flex;flex-direction:column;gap:8px}
+.src,.silo{padding:10px 12px;border:1.5px solid var(--line);font-weight:500;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.silo{background:var(--con);border-color:transparent}
+.silo b{font-weight:500;font-size:13px;color:var(--mute);white-space:nowrap}
+.arrows{display:flex;flex-direction:column;gap:8px}.arrows i{flex:1;display:flex;align-items:center}.arrows i::before{content:"";flex:1;border-top:1.5px solid var(--line)}.arrows i::after{content:"";border:5px solid transparent;border-left:7px solid var(--line)}
+.out{display:flex;flex-direction:column;justify-content:center;gap:10px;padding-left:8px}
+.void{border:1.5px dashed var(--line);padding:16px;font-size:15px}
+.void strong{display:block;font-size:26px;line-height:1.1}
+.ledger{background:var(--y);color:var(--yi);padding:16px;font-size:15px}
+.ledger strong{display:block;font-size:20px;line-height:1.15}
+.colh{font-size:13px;color:var(--mute);margin-bottom:6px}
+@media(max-width:700px){.flow{grid-template-columns:1fr 24px 1fr}.out{grid-column:1/-1;padding:14px 0 0}#ar2{display:none}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--con);border:1px solid var(--con)}
+.stat{background:var(--bg);padding:18px}
+.stat .n{font-size:clamp(30px,3.4vw,40px);font-weight:700;line-height:1}
+.stat p{margin:8px 0 4px;font-size:15px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--bg);border:1.5px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font-size:13px;color:var(--mute)}
+.card h3{margin:0;font-size:22px;line-height:1.1}
+.card .one{margin:0;font-style:italic}
+.kv{display:grid;grid-template-columns:7.5em 1fr;gap:4px 10px;font-size:14px;margin:0}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.big{font-size:26px;font-weight:700;line-height:1}
+.weak{background:var(--con);padding:8px 10px;font-size:14px;margin-top:auto}
+.sel{outline:4px solid var(--y);outline-offset:-1px}
+/* map */
+.fig{position:relative;min-height:440px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--line);vertical-align:-1px;margin-right:6px}
+/* two columns */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:grid;grid-template-columns:7.5em 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--con);font-size:15px}
+.list li span:first-child{font-weight:700}
+.dead span:first-child{text-decoration:line-through;text-decoration-thickness:2px}
+/* survey */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.p{border:1.5px solid var(--line);padding:14px;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.p.want{background:var(--y);color:var(--yi);border-color:var(--y)}
+.p.no{background:var(--con2);border-color:var(--con)}
+.p b{font-size:15px}
+.p q{font-style:italic}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--line);margin-top:30px}
+.tl div{position:relative;padding:18px 12px 0 0;font-size:14px}
+.tl div::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--line)}
+.tl div.now::before{background:var(--y);border-color:var(--y)}
+.tl .yr{font-size:22px;font-weight:700;display:block;line-height:1.1}
+.tl .win{position:absolute;top:-30px;left:0;right:0;font-size:13px}
+.window{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:6px}
+.window span{grid-column:1/3;background:var(--y);color:var(--yi);font-size:13px;font-weight:500;padding:4px 8px}
+@media(max-width:600px){.tl,.window{grid-template-columns:1fr 1fr;row-gap:20px}.window span{grid-column:1/-1}}
+/* opportunities */
+.ops{counter-reset:o;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--con);border:1px solid var(--con)}
+.ops li{background:var(--bg);padding:16px;counter-increment:o;display:grid;grid-template-columns:2.2em 1fr;gap:4px 8px}
+.ops li::before{content:counter(o);font-size:26px;font-weight:700;line-height:1;grid-row:span 2}
+.ops li:first-child{background:var(--y);color:var(--yi)}
+.ops b{font-size:16px}.ops span{font-size:14px}
+.avoid{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.avoid div{border:1.5px solid var(--line);padding:8px 12px;font-size:14px}
+.avoid s{font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--con);vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+code{overflow-wrap:anywhere;font-size:13px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll"><a href="#problem">Problem</a><a href="#numbers">Numbers</a><a href="#lineup">Slide line-up</a><a href="#map">Positioning</a><a href="#lessons">Lessons</a><a href="#survey">Survey</a><a href="#window">Timing</a><a href="#opportunities">Opportunities</a><a href="#sources">Sources</a></nav>
+
+<section class="band" id="problem"><div class="wrap">
+<p class="small">FIT3134 Assessment 1 · expense-tracking vertical · research as of 7 Dec 2026</p>
+<h1>Every wallet tracks itself. Nobody tracks the student.</h1>
+<p class="lead">Young Malaysians pay through 3 to 5 banks and e-wallets. Each one shows only its own slice, much of it lands in "Others", and manual tracking dies within weeks.</p>
+<div class="flow">
+ <div><div class="colh">Where the money goes out</div><div class="col" id="src"></div></div>
+ <div class="arrows" style="padding-top:26px" id="ar1"></div>
+ <div><div class="colh">What each one shows you</div><div class="col" id="silo"></div></div>
+ <div class="arrows" style="padding-top:26px" id="ar2"></div>
+ <div class="out">
+  <div class="void"><strong>No single picture</strong>Five partial views, mis-tagged spend, and a manual spreadsheet nobody keeps up.</div>
+  <div class="ledger"><strong>The gap: one ledger across all of them</strong>No Malaysian app offers this today.</div>
+ </div>
+</div>
+<p class="small" style="margin-top:12px">Count of 3 to 5 sources per person is inferred; no survey measures it [11]. Silo views from MAE and Touch 'n Go GOfinance [06, 11] and interviews P2 and P6.</p>
+</div></section>
+
+<section class="band con" id="numbers"><div class="wrap">
+<h2>The numbers that frame it</h2>
+<p class="lead">Retention is the real enemy, not features.</p>
+<div class="stats" id="stats"></div>
+</div></section>
+
+<section class="band" id="lineup"><div class="wrap">
+<h2>Slide line-up: one global, one regional, one local</h2>
+<p class="lead">Monarch is the selected startup (yellow outline). It has the strongest measurable numbers and its promise, everything in one place, is exactly Malaysia's gap.</p>
+<div class="cards" id="cards"></div>
+<p class="small" style="margin-top:12px">Alternates: Copilot (global, AI categorisation) [02] · Cleo (global, Gen Z personality) [03] · Ryt Bank (local, 1.2M customers in about 7 months) [11].</p>
+</div></section>
+
+<section class="band con" id="map"><div class="wrap">
+<h2>Nobody in Malaysia is automatic and complete</h2>
+<p class="lead">Players sit either in manual-but-complete or automatic-but-siloed. The top-right corner is held only by US apps that don't work here.</p>
+<div class="fig" id="fig"><svg id="mapsvg" role="img" aria-label="Positioning map of expense trackers by capture automation and account coverage"></svg></div>
+<div class="legend"><span><i class="dot" style="background:var(--ink)"></i>Available in Malaysia</span><span><i class="dot"></i>Not available in Malaysia</span><span><i class="dot" style="background:var(--y);border-color:var(--y)"></i>Our target</span></div>
+<p class="small">Positions are our judgement from research files 01 to 11, not measured scores.</p>
+</div></section>
+
+<section class="band" id="lessons"><div class="wrap">
+<h2>Free dies, paid survives</h2>
+<p class="lead">Ad- and referral-funded trackers can't cover the cost of data. Focused paid apps can.</p>
+<div class="two">
+ <div><h3 style="margin:0 0 6px">Graveyard</h3><ul class="list dead" id="dead"></ul></div>
+ <div><h3 style="margin:0 0 6px">Survivors</h3><ul class="list" id="alive"></ul></div>
+</div>
+</div></section>
+
+<section class="band con" id="survey"><div class="wrap">
+<h2>Our six interviews: half don't feel the pain yet</h2>
+<p class="lead">The two who want a tool want the same thing: automatic capture, right categories, very simple. Supplementary only, n=6.</p>
+<div class="people" id="people"></div>
+<p class="small" style="margin-top:12px">Yellow = wants a tool · grey = no need yet. P2 is paraphrased pending recording consent. Implication: first-jobbers may feel this more than current students [09].</p>
+</div></section>
+
+<section class="band" id="window"><div class="wrap">
+<h2>A one-to-two-year window before banks close it</h2>
+<p class="lead">Bank Negara's open-finance policy will make big banks and e-wallets show your other accounts inside their own apps.</p>
+<div class="window"><span>Our window (inferred)</span></div>
+<div class="tl">
+ <div class="now"><span class="yr">Nov 2026</span>BNM issues open-finance policy on PayNet's platform</div>
+ <div><span class="yr">2027</span>No cross-provider view exists yet</div>
+ <div><span class="yr">Jan 2028</span>Banks with over 1M customers must share data</div>
+ <div><span class="yr">Jan 2029</span>E-wallets with over 5M users follow</div>
+</div>
+<p class="small" style="margin-top:14px">Source [11]. Policy scope rests on search summaries; the PDF itself returned 404.</p>
+</div></section>
+
+<section class="band con" id="opportunities"><div class="wrap">
+<h2>Where we can win</h2>
+<p class="lead">Ranked by strength of evidence.</p>
+<ol class="ops" id="ops"></ol>
+<div class="avoid"><div><s>Generic AI money chat</s> · ChatGPT owns it [10]</div><div><s>Cash advances</s> · Cleo's FTC trap [03]</div><div><s>Free with ads</s> · how Mint died [04]</div></div>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+<h2>Sources</h2>
+<p class="lead">Every number links to its URL inside these files, in the <code>research/</code> folder. Check the file before putting a number on the slide.</p>
+<table class="stack"><thead><tr><th>#</th><th>File</th><th>Covers</th></tr></thead><tbody id="src-t"></tbody></table>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flows=[["Maybank card","MAE: Maybank only"],["Touch 'n Go","GOfinance: in-wallet only"],["ShopeePay","Order history, no budget"],["GrabPay","Ride receipts"],["Cash","Nothing"]];
+src.innerHTML=flows.map(f=>`<div class="src">${esc(f[0])}</div>`).join('');
+silo.innerHTML=flows.map(f=>`<div class="silo">${esc(f[1].split(':')[0])}<b>${esc(f[1].includes(':')?f[1].split(':')[1].trim():'')}</b></div>`).join('');
+ar1.innerHTML=ar2.innerHTML=flows.map(()=>'<i></i>').join('');
+
+const st=[["~2%","of finance-app installers still active at day 30","07"],["538","e-payments per Malaysian in 2025, up 25%","11"],["34%","say budgeting is too time-consuming (US)","07"],["13%","of negative reviews blame broken bank sync","08"],["RM5–10","a month is what our interviewees would pay","Survey"]];
+stats.innerHTML=st.map(s=>`<div class="stat"><div class="n">${esc(s[0])}</div><p>${esc(s[1])}</p><span class="small">[${esc(s[2])}]</span></div>`).join('');
+
+const cs=[
+ {tag:"Global · US · selected startup",name:"Monarch Money",sel:1,one:"Every bank, card and investment account in one app, alone or with a partner.",kv:[["Problem","Accounts scattered; Mint shut down"],["User","Households, couples"],["Payer","User, US$99.99/yr"]],big:"~$100M ARR",bigs:"1M+ members, Oct 2026. Subscribers 20x after Mint's shutdown notice. 4.9 on iOS from 122K ratings.",weak:"Churn from bank-sync decay. Not available in Malaysia.",f:"01"},
+ {tag:"Regional · Vietnam",name:"Money Lover",one:"A phone ledger for logging daily spending into wallets, with optional paid bank linking.",kv:[["Problem","No good mobile tool to log expenses"],["User","Mass-market SEA smartphone users"],["Payer","Premium RM99.90 lifetime or sync RM8.90–12.90/mo"]],big:"10M+ users",bigs:"8.9M Play installs, 4.5 from 208K ratings. Asia's first card-linking finance app.",weak:"Paid sync breaks; a \"lifetime\" deal was revoked.",f:"06"},
+ {tag:"Local · Malaysia",name:"MAE by Maybank",one:"Maybank's app auto-sorts your Maybank spending into a monthly summary.",kv:[["Problem","Customers want to see their spending"],["User","Maybank customers, incl. students"],["Payer","Nobody; the bank funds it"]],big:"14.0M installs",bigs:"4.27 from 126K ratings. Used by 44% of e-wallet users (Ipsos, Dec 2025). No engagement figure published.",weak:"Sees Maybank only. Categories can't be edited.",f:"11"}];
+cards.innerHTML=cs.map(c=>`<article class="card${c.sel?' sel':''}"><span class="tag">${esc(c.tag)}</span><h3>${esc(c.name)}</h3><p class="one">${esc(c.one)}</p><dl class="kv">${c.kv.map(k=>`<dt>${esc(k[0])}</dt><dd>${esc(k[1])}</dd>`).join('')}</dl><div><div class="big">${esc(c.big)}</div><span class="small">${esc(c.bigs)}</span></div><div class="weak">Weak spot: ${esc(c.weak)}</div><span class="small">Source [${esc(c.f)}]</span></article>`).join('');
+
+const dead=[["Mint","Shut Mar 2024 with 3.6M monthly users; free, referral-funded [04]"],["Pocketbook","Australia, ~800K users, shut by Zip 2022 [05]"],["MoneyBrilliant","Bought and shut by Westpac 2022 [05]"],["Raiz MY","Malaysian exit Sep 2024 [11]"],["Seedly app","Singapore, shut Dec 2025 despite bank sync [06]"]];
+const alive=[["Monarch","Subscription only, ~$100M ARR [01]"],["Copilot","Profitable since 2023, 100k+ subscribers [02]"],["Money Manager","23.4M installs with zero bank sync; fast entry [06]"],["Cleo","$254M 2025 revenue, but 62% from cash advances [03]"]];
+const li=a=>a.map(x=>`<li><span>${esc(x[0])}</span><span>${esc(x[1])}</span></li>`).join('');
+document.getElementById('dead').innerHTML=li(dead);document.getElementById('alive').innerHTML=li(alive);
+
+const ppl=[["P1","no","No need yet","Would use AI later: writing manually takes too long. Not worried about privacy."],["P2","want","Lump-sum limit in head","TNG's chart is unreliable and mostly \"Others\". Pays across several wallets. Worried one dashboard is a security risk."],["P3","no","Tracks big buys only","Keeps daily spend in memory; would track once spending grows."],["P4","want","Tried and gave up","“So hard to keep consistent.” Wants auto-tracking from TNG alerts, kept simple. Would pay RM5–10/mo."],["P5","no","Pays self first","Moves savings out; doesn't track the rest."],["P6","want","Used Maybank's AI tags","“Wasn't very accurate.” Forgets to cancel subscriptions. RM5/mo fine, RM20 too much."]];
+people.innerHTML=ppl.map(p=>`<div class="p ${p[1]}"><b>${esc(p[0])} · ${esc(p[2])}</b><span>${esc(p[3])}</span></div>`).join('');
+
+const op=[["One ledger across banks and e-wallets","Nobody offers it in Malaysia; banks must by 2028 [11]"],["Capture without bank APIs","Android notification reading, forwarded e-statements (Finory, 4.7 rating), receipt OCR [11]"],["Categories that learn from one fix","Kills the \"Others\" bucket P2 and P6 hit [02, 08]"],["Forgiving after a lapse","Easy catch-up, no lockouts; lapses kill habits most [08]"],["Subscription detector","P6's pain; Rocket Money sold for $1.275B on it [04]"],["Visible security","Read-only, no stored bank passwords, data promise; answers P2 [08]"],["Fair price","RM5–10/mo or one-time; never paywall entry or history [06, 11]"],["Housemate cost splitting","Splitwise's free-tier cap is its top complaint [06]"]];
+ops.innerHTML=op.map(o=>`<li><b>${esc(o[0])}</b><span>${esc(o[1])}</span></li>`).join('');
+
+const files=[["01","01-monarch-money.md","Monarch deep dive"],["02","02-copilot-money.md","Copilot, 200 coded App Store reviews"],["03","03-cleo-ai.md","Cleo, revenue mix, FTC case"],["04","04-global-established-players.md","YNAB, Rocket Money, Mint and others"],["05","05-australia-local.md","Australian players, open banking"],["06","06-regional-apac.md","Money Lover, Money Manager, Wallet, Splitwise, Seedly"],["07","07-market-and-retention-data.md","Market size, retention, behaviour studies"],["08","08-user-voice-pain-points.md","Pain points from ~6,800 reviews and posts"],["09","09-students-genz-segment.md","Students and Gen Z, user vs payer"],["10","10-ai-native-and-trends.md","AI-native apps and funding"],["11","11-malaysia-local.md","Malaysian wallets, digital banks, open finance"]];
+document.getElementById('src-t').innerHTML=files.map(f=>`<tr><td>${esc(f[0])}</td><td><code>${esc(f[1])}</code></td><td>${esc(f[2])}</td></tr>`).join('');
+
+const pts=[["Money Manager",.1,.6,1],["Money Lover",.32,.68,1],["Spendee",.45,.55,1],["Splitwise",.14,.3,1],["MAE",.84,.18,1],["TNG GOfinance",.7,.1,1],["Ryt Bank AI",.62,.27,1],["Monarch",.92,.97,0],["Copilot",.86,.8,0],["Our target",.6,.88,2]];
+const s=document.getElementById('mapsvg');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,n=W<520,m={l:n?28:44,r:16,t:16,b:n?30:40},w=W-m.l-m.r,h=H-m.t-m.b;const X=v=>m.l+v*w,Y=v=>m.t+(1-v)*h;const ink=getComputedStyle(document.body).color;
+let o=`<rect x="${X(.5)}" y="${Y(1)}" width="${w/2}" height="${h/2}" fill="#ffe600" opacity=".18"/>`;
+o+=`<line x1="${X(0)}" y1="${Y(.5)}" x2="${X(1)}" y2="${Y(.5)}" stroke="${ink}" stroke-opacity=".25"/><line x1="${X(.5)}" y1="${Y(0)}" x2="${X(.5)}" y2="${Y(1)}" stroke="${ink}" stroke-opacity=".25"/>`;
+o+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(1)}" y2="${Y(0)}" stroke="${ink}" stroke-width="1.5"/><line x1="${X(0)}" y1="${Y(0)}" x2="${X(0)}" y2="${Y(1)}" stroke="${ink}" stroke-width="1.5"/>`;
+o+=`<text x="${X(0)}" y="${H-8}" font-size="13" fill="${ink}" opacity=".7">Manual entry</text><text x="${X(1)}" y="${H-8}" font-size="13" fill="${ink}" opacity=".7" text-anchor="end">Automatic capture</text>`;
+o+=`<text transform="translate(${n?14:18},${Y(0)}) rotate(-90)" font-size="13" fill="${ink}" opacity=".7">One provider</text><text transform="translate(${n?14:18},${Y(1)}) rotate(-90)" font-size="13" fill="${ink}" opacity=".7" text-anchor="end">All accounts</text>`;
+for(const p of pts){const x=X(p[1]),y=Y(p[2]),r=p[3]==2?10:7,right=p[1]>.75;const fill=p[3]==1?ink:p[3]==2?'#ffe600':'none',st=p[3]==2?'#111110':ink;
+o+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${st}" stroke-width="1.5"/><text x="${right?x-r-6:x+r+6}" y="${y+4}" font-size="${n?12:14}" font-weight="${p[3]==2?700:500}" fill="${ink}" text-anchor="${right?'end':'start'}">${esc(p[0])}</text>`}
+s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>

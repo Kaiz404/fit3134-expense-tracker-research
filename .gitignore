@@ -1,0 +1,7 @@
+# Unit material marked DO NOT SHARE
+*Master Document*.md
+# Interview recordings (participant privacy)
+Surveys/
+# Generated review dumps
+research/08-user-voice-tools/*.json
+__pycache__/
