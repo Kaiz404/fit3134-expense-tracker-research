@@ -13,6 +13,6 @@ Competitor and user research for Assessment 1 (vertical summary).
 | `research/01-11-*.md` | Cited deep dives: Monarch, Copilot, Cleo, global players, Australia, Asia-Pacific, market data, user pain points, students and Gen Z, AI-native trends, Malaysia |
 | `research/08-user-voice-tools/` | Scripts that collect and code app reviews (rerunnable) |
 | `research/BRIEF.md` | The brief every research file followed |
-| `Surveys/` | Six interview recordings |
+| `Surveys/` | Six interview recordings, kept local only for participant privacy (not in this repo) |
 
 Every number in `research/` cites the URL it came from. Check the file before putting a number on the slide. Numbers marked "(search snippet)" or "(inferred)" need a second look.
