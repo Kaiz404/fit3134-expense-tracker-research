@@ -33,7 +33,7 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 > We picked Monarch Money, because its whole promise is everything in one place.
 > In one line: Monarch is a paid app that puts all your accounts in one view, to track and plan spending.
 > Every account, one view.
-> Its CEO was Mint's first product manager. Mint was free and ad-funded, and it shut. So Monarch charges instead.
+> Its CEO was the first product manager at Mint, a free budgeting app that ran on ads and shut down in 2024. So Monarch charges instead.
 
 **If running long, cut this:** "Every account, one view."
 
@@ -56,7 +56,7 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 **Point at:** the red crossed problem, then the green ticked fix, then the proof pill under it. Do this for each column. For MAE: "No view of spending", then "Auto-sorted in bank app", then the CEO '20 pill.
 
 > Row 2a: problem, fix, and proof.
-> Monarch: Mint is gone, and people's accounts are split across many places. Monarch is a paid app for all your accounts. Subscribers grew 20 times after Mint's shutdown news, says its CEO.
+> Monarch: people's money is split across many accounts. Monarch is a paid app for all your accounts. Its subscribers grew 20 times in a year, says its CEO.
 > Copilot: apps kept repeating sorting mistakes. Copilot learns from each fix. One user says they now only fix "2-4 transactions a month".
 > Money Lover: there was no good phone logger. So, fast manual entry. A Malaysian user says you "just hit the plus button".
 > MAE: no view of your spending, so the bank app sorts it for you. Maybank's CEO launched it to help customers "track their spending".
@@ -68,7 +68,7 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 **Point at:** the person icon (users), the card icon (who pays) and the dark price tag, then the grey evidence line. For MAE: "Maybank users" with the "free" tag, "Maybank funds it", then "53% of e-wallet users (Ipsos '26)".
 
 > Row 2b: who uses it, and who pays.
-> Monarch: couples and households, many of them ex-Mint users. The user pays, 99.99 US dollars a year. About 500 thousand pay, Sacra estimates, out of over 1 million members.
+> Monarch: couples and households. The user pays, 99.99 US dollars a year. About 500 thousand pay, Sacra estimates, out of over 1 million members.
 > Copilot: Apple users with a lot of accounts, about 10 linked each. The user pays, 95 to 109 dollars a year. Over 100 thousand subscribers and profitable, as of March 2024.
 > Money Lover is free for phone users in 34 countries. Upgraders pay RM99.90 for lifetime. Its listing claims over 10 million users.
 > MAE is free for Maybank users. Maybank pays, to win deposits. That's our inference. Ipsos says 53 percent of e-wallet users use MAE.
@@ -138,7 +138,7 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 |---|---|---|
 | 1 One-liner of the selected startup | Block 2, 0:40 to 1:05 | "Monarch is a paid app that puts all your accounts in one view, to track and plan spending." |
 | 2 Three related players (global, regional, local) | Block 3.0, 1:05 to 1:15 | Copilot (global, US), Money Lover (regional, Vietnam), MAE by Maybank (local, Malaysia) |
-| 2a Problem and solution, with evidence | Block 1 + 3.1, 0:00 to 0:40 and 1:15 to 2:00 | 538 e-payments (Bank Negara); up to 5 places (our estimate); 208 to 332 bankruptcies, nearly 60% (RinggitPlus); Mint gone, accounts split, 20x subscribers (CEO's claim); Copilot user "2-4 transactions a month" (Oct 2026); Money Lover user "just hit the plus button" (MY, Mar 2021); bottom row tagged 2a; MAE auto-sorts spend in the bank app, Maybank CEO: tools to "track their spending" (2020) |
+| 2a Problem and solution, with evidence | Block 1 + 3.1, 0:00 to 0:40 and 1:15 to 2:00 | 538 e-payments (Bank Negara); up to 5 places (our estimate); 208 to 332 bankruptcies, nearly 60% (RinggitPlus); money split across accounts, subscribers up 20x in a year (CEO's claim); Copilot user "2-4 transactions a month" (Oct 2026); Money Lover user "just hit the plus button" (MY, Mar 2021); bottom row tagged 2a; MAE auto-sorts spend in the bank app, Maybank CEO: tools to "track their spending" (2020) |
 | 2b Users and paying customers, with evidence | Block 3.2, 2:00 to 2:45 | US$99.99/yr, ~500K pay (Sacra's estimate) of 1M+ (CEO, via Dealroom); US$95 to 109/yr, 100K+ subs, profitable (Mar 2024); free, RM99.90 lifetime, 10M+ users (listing claim); MAE free for Maybank users, Maybank pays (our inference), 53% of e-wallet users (Ipsos, Apr 2026) |
 | 2c Key feature and measurable value, strong evidence | Block 3.3, 2:45 to 3:35 | 13,000+ institutions, US$100M ARR (Dealroom); halves re-sorting (Copilot's own claim; example is our illustration); 4.5 stars from 208K ratings, "used this app for 10 years"; ~8M Tabung goals set, RM7.1M saved for cars, for spending linked to Tabung through Boosters (Maybank's own figures) |
 | User evidence backing 2a and 2c | Block 4, 3:35 to 4:23 | 2 in 100 at day 30 (Adjust 2025, all finance apps; other samples 8 to 9%); 2,511 reviews, 12 apps; bank link 13%, price ~13% (raw 18%); 6 interviews, quotes from 4 and 6; MAE tracker reviews 30 of 41 negative (our coding) |
@@ -202,7 +202,7 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 | Monarch 20x subscribers after Mint's shutdown news, CEO's claim | `research/01-monarch-money.md:17`, `:174` |
 | Copilot user "2-4 transactions a month" (Oct 2026); ~10 accounts linked per user | `research/02-copilot-money.md:80`, `:32` |
 | Money Lover user "just hit the plus button" (MY, Mar 2021); users in 34 countries | `research/06-regional-apac.md:44`, `:36` |
-| Monarch couples and households, ex-Mint users | `research/01-monarch-money.md:7`, `:54`, `:74` |
+| Monarch couples and households; subscribers up 20x in a year | `research/01-monarch-money.md:7`, `:74`, `:17` |
 | MAE spending linked to Tabung through Boosters | `research/12-local-player-mae-vs-ryt.md:36` |
 | MAE Expenses auto-sorts Maybank account, card and QR spend in the bank app | `research/06-regional-apac.md:117`; `research/11-malaysia-local.md:9` |
 | Maybank CEO, Oct 2020: tools "to help customers track their spending while encouraging them to save too" | `research/12-local-player-mae-vs-ryt.md:29` |
