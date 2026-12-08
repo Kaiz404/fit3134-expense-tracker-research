@@ -53,24 +53,24 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 
 ### 3.1 Row 2a: problem and solution (1:15 to 2:00)
 
-**Point at:** the grey crossed-out problem, then the bold ticked fix, then the proof pill under it. Do this for each column. For MAE: "No view of spending", then "Auto-sorted in bank app", then the CEO '20 pill.
+**Point at:** the red crossed problem, then the green ticked fix, then the proof pill under it. Do this for each column. For MAE: "No view of spending", then "Auto-sorted in bank app", then the CEO '20 pill.
 
 > Row 2a: problem, fix, and proof.
-> Monarch: ad-funded Mint shut in 2024. Monarch is a paid app for all your accounts. Subscribers grew 20 times after Mint's shutdown news, says its CEO.
-> Copilot: apps kept repeating sorting mistakes. In 2020 its founder said they "never felt smart". Copilot learns from each fix.
-> Money Lover: in 2018 its founder couldn't find a "good mobile tool". So, fast manual entry.
+> Monarch: Mint is gone, and people's accounts are split across many places. Monarch is a paid app for all your accounts. Subscribers grew 20 times after Mint's shutdown news, says its CEO.
+> Copilot: apps kept repeating sorting mistakes. Copilot learns from each fix. One user says they now only fix "2-4 transactions a month".
+> Money Lover: there was no good phone logger. So, fast manual entry. A Malaysian user says you "just hit the plus button".
 > MAE: no view of your spending, so the bank app sorts it for you. Maybank's CEO launched it to help customers "track their spending".
 
 **If running long, cut this:** the Money Lover line (the pill stays on the poster).
 
 ### 3.2 Row 2b: who uses it vs who pays (2:00 to 2:45)
 
-**Point at:** the person icon (users), the card icon (who pays) and the dark price tag, then the grey evidence line. For MAE: "Maybank users" with the "free" tag, "Maybank (our inference)", then "53% of e-wallet users (Ipsos '26)".
+**Point at:** the person icon (users), the card icon (who pays) and the dark price tag, then the grey evidence line. For MAE: "Maybank users" with the "free" tag, "Maybank funds it", then "53% of e-wallet users (Ipsos '26)".
 
 > Row 2b: who uses it, and who pays.
-> Monarch: US and Canadian households. The user pays, 99.99 US dollars a year. About 500 thousand pay, Sacra estimates, out of over 1 million members.
-> Copilot: US Apple and web users. The user pays, 95 to 109 dollars a year. Over 100 thousand subscribers and profitable, as of March 2024.
-> Money Lover is free for Southeast Asian phone users. Upgraders pay RM99.90 for lifetime. Its listing claims over 10 million users.
+> Monarch: couples and households, many of them ex-Mint users. The user pays, 99.99 US dollars a year. About 500 thousand pay, Sacra estimates, out of over 1 million members.
+> Copilot: Apple users with a lot of accounts, about 10 linked each. The user pays, 95 to 109 dollars a year. Over 100 thousand subscribers and profitable, as of March 2024.
+> Money Lover is free for phone users in 34 countries. Upgraders pay RM99.90 for lifetime. Its listing claims over 10 million users.
 > MAE is free for Maybank users. Maybank pays, to win deposits. That's our inference. Ipsos says 53 percent of e-wallet users use MAE.
 
 **If running long, cut this:** "out of over 1 million members" (it is printed).
@@ -82,8 +82,8 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 > Row 2c: the key feature, and what it's worth.
 > Monarch's all-account view links over 13,000 institutions. And people pay 100 million US dollars a year for it. That's Monarch's own figure, via Dealroom.
 > Copilot's self-learning categories: fix Starbucks to Food once, and it remembers. That's our illustration. Copilot claims it halves manual re-sorting.
-> Money Lover's bank-free logging: 4.5 stars from 208 thousand ratings. One reviewer has "used this app for 10 years".
-> MAE pairs expense tracking with Tabung savings goals. Maybank publishes no number for the tracker alone. But customers have set about 8 million Tabung goals. That's Maybank's own figure.
+> Money Lover's bank-free logging: the whole app is the logger, so its rating is the logger's rating. 4.5 stars from 208 thousand ratings. One reviewer has "used this app for 10 years".
+> MAE links your spending to Tabung savings goals, for example Spare Change rounds up what you spend into a Tabung. Customers have set about 8 million Tabung goals. That's Maybank's own figure.
 
 **If running long, cut this:** "fix Starbucks to Food once, and it remembers. That's our illustration." (the box shows it, and the box itself is labelled "our illustration").
 
@@ -92,7 +92,7 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 ## Block 4. Users: bottom row (3:35 to 4:23)
 
 **Speaker:** D
-**Point at:** the dot grid (the two dark dots), then the complaint bars top to bottom, then the two interview quotes and the "MAE reviews agree" line.
+**Point at:** the dot grid (the two dark dots), then the big "1 in 8" in the complaints panel, then the two interview quotes and the "MAE reviews agree" line.
 
 > Why is this hard? Look at the dots. Only 2 in 100 people who install a finance app still use it on day 30. That's Adjust's 2025 data, for all finance apps. Other samples say 8 to 9 percent.
 > We coded 2,511 bad reviews across 12 apps. Bank link fails is the top functional complaint, 13 percent. Price is about 13 percent after our hand-check. Raw, it was 18.
@@ -138,11 +138,11 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 |---|---|---|
 | 1 One-liner of the selected startup | Block 2, 0:40 to 1:05 | "Monarch is a paid app that puts all your accounts in one view, to track and plan spending." |
 | 2 Three related players (global, regional, local) | Block 3.0, 1:05 to 1:15 | Copilot (global, US), Money Lover (regional, Vietnam), MAE by Maybank (local, Malaysia) |
-| 2a Problem and solution, with evidence | Block 1 + 3.1, 0:00 to 0:40 and 1:15 to 2:00 | 538 e-payments (Bank Negara); up to 5 places (our estimate); 208 to 332 bankruptcies, nearly 60% (RinggitPlus); Mint shut 2024, 20x subscribers (CEO's claim); "never felt smart" (2020); "good mobile tool" (2018); MAE auto-sorts spend in the bank app, Maybank CEO: tools to "track their spending" (2020) |
+| 2a Problem and solution, with evidence | Block 1 + 3.1, 0:00 to 0:40 and 1:15 to 2:00 | 538 e-payments (Bank Negara); up to 5 places (our estimate); 208 to 332 bankruptcies, nearly 60% (RinggitPlus); Mint gone, accounts split, 20x subscribers (CEO's claim); Copilot user "2-4 transactions a month" (Oct 2026); Money Lover user "just hit the plus button" (MY, Mar 2021); bottom row tagged 2a; MAE auto-sorts spend in the bank app, Maybank CEO: tools to "track their spending" (2020) |
 | 2b Users and paying customers, with evidence | Block 3.2, 2:00 to 2:45 | US$99.99/yr, ~500K pay (Sacra's estimate) of 1M+ (CEO, via Dealroom); US$95 to 109/yr, 100K+ subs, profitable (Mar 2024); free, RM99.90 lifetime, 10M+ users (listing claim); MAE free for Maybank users, Maybank pays (our inference), 53% of e-wallet users (Ipsos, Apr 2026) |
-| 2c Key feature and measurable value, strong evidence | Block 3.3, 2:45 to 3:35 | 13,000+ institutions, US$100M ARR (Dealroom); halves re-sorting (Copilot's own claim; example is our illustration); 4.5 stars from 208K ratings, "used this app for 10 years"; ~8M Tabung goals set, RM7.1M saved for cars (Maybank's own figures; no Expenses-only number) |
+| 2c Key feature and measurable value, strong evidence | Block 3.3, 2:45 to 3:35 | 13,000+ institutions, US$100M ARR (Dealroom); halves re-sorting (Copilot's own claim; example is our illustration); 4.5 stars from 208K ratings, "used this app for 10 years"; ~8M Tabung goals set, RM7.1M saved for cars, for spending linked to Tabung through Boosters (Maybank's own figures) |
 | User evidence backing 2a and 2c | Block 4, 3:35 to 4:23 | 2 in 100 at day 30 (Adjust 2025, all finance apps; other samples 8 to 9%); 2,511 reviews, 12 apps; bank link 13%, price ~13% (raw 18%); 6 interviews, quotes from 4 and 6; MAE tracker reviews 30 of 41 negative (our coding) |
-| 3 Formatting / visual aids | Every block ("Point at" cues) | Speakers use each visual as they talk: payment logo tiles and brackets, bankruptcy bars, 1-view chips, 2a/2b/2c row labels, value tags on each 2c number, MAE RM7.1M and ~8M, dot grid, complaint bars, gap panel with each player's logo and a red or yellow chip |
+| 3 Formatting / visual aids | Every block ("Point at" cues) | Speakers use each visual as they talk: payment logo tiles and brackets, bankruptcy bars, 1-view chips, 2a/2b/2c row labels, value tags on each 2c number, MAE RM7.1M and ~8M, dot grid, "1 in 8" complaints headline, gap panel with each player's logo and a red or yellow chip |
 | 4 Live presentation within time | Whole script | About 626 spoken words at 130 wpm, ends about 4:48 with a 12 s buffer; a cut line per block |
 
 ---
@@ -150,7 +150,7 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 ## Likely marker questions
 
 1. **Copilot is US-only. Why call it "global"?**
-   "Global" is the rubric's tier: an international benchmark from outside our region, not a claim that it's sold everywhere. The poster says "Global, US" for that reason. Copilot supports only US banks and is only in the US App Store (`research/02-copilot-money.md:106-107`). We chose it because it is the research's pick if the key feature is categories that learn (`research/00-SYNTHESIS.md:31`, `:55`, `:63`).
+   "Global" is the rubric's tier: an international benchmark from outside our region, not a claim that it's sold everywhere. The poster says "Global · US only" for that reason, which matches the gap panel. Copilot supports only US banks and is only in the US App Store (`research/02-copilot-money.md:106-107`). We chose it because it is the research's pick if the key feature is categories that learn (`research/00-SYNTHESIS.md:31`, `:55`, `:63`).
 
 2. **Why MAE by Maybank as the local player, and not a startup like Ryt Bank?**
    MAE's problem is ours, in Maybank's own words: "greater control and visibility on expenditure" (2019) and tools to "track their spending" (2020) (`research/12-local-player-mae-vs-ryt.md:27`, `:29`). It is the bank our interviewees named (`research/11-malaysia-local.md:12`). We assessed Ryt Bank too. Its numbers are cleaner (10M+ Ryt AI uses), but they measure an AI used mainly to pay. Only 4 of 2,918 Ryt reviews mention spending tracking, and Ryt describes its problem as banking drudgery (`research/12-local-player-mae-vs-ryt.md:247-262`).
@@ -200,8 +200,10 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 | CEO Val Agostino was Mint's first product manager | `research/01-monarch-money.md:31` |
 | Mint free, ad/referral-funded, shut Mar 2024 | `research/04-global-established-players.md:15` |
 | Monarch 20x subscribers after Mint's shutdown news, CEO's claim | `research/01-monarch-money.md:17`, `:174` |
-| Copilot "never felt smart" (2020) | `research/02-copilot-money.md:22` |
-| Money Lover "good mobile tool" (2018) | `research/06-regional-apac.md:35` |
+| Copilot user "2-4 transactions a month" (Oct 2026); ~10 accounts linked per user | `research/02-copilot-money.md:80`, `:32` |
+| Money Lover user "just hit the plus button" (MY, Mar 2021); users in 34 countries | `research/06-regional-apac.md:44`, `:36` |
+| Monarch couples and households, ex-Mint users | `research/01-monarch-money.md:7`, `:54`, `:74` |
+| MAE spending linked to Tabung through Boosters | `research/12-local-player-mae-vs-ryt.md:36` |
 | MAE Expenses auto-sorts Maybank account, card and QR spend in the bank app | `research/06-regional-apac.md:117`; `research/11-malaysia-local.md:9` |
 | Maybank CEO, Oct 2020: tools "to help customers track their spending while encouraging them to save too" | `research/12-local-player-mae-vs-ryt.md:29` |
 | Monarch US$99.99/yr; ~500K pay (Sacra) of 1M+ (CEO, via Dealroom) | `research/01-monarch-money.md:18-20`, `:26`, `:68`, `:75`, `:173` |
