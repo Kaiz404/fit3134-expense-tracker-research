@@ -3,18 +3,18 @@
 Poster: `canvas/vertical-summary-A3-infographic-updated.pdf` (A3 landscape; source `canvas/vertical-summary-A3-infographic-updated.html`).
 Five blocks in the poster's reading order, with "point at" cues. Every line is checked against `research/`.
 
-- Pace: about 130 words a minute. Only the `>` lines are spoken. About 627 spoken words, so a planned finish of about 4:48, with about 12 seconds spare inside the 5-minute limit.
+- Pace: about 130 words a minute. Only the `>` lines are spoken. About 626 spoken words, so a planned finish of about 4:48, with about 12 seconds spare inside the 5-minute limit.
 - Speakers A to D are placeholders. With 3 people, give Block 3 to one person and merge Blocks 4 and 5.
 - Caveats are said out loud: "our estimate", "our inference", "Copilot's own claim", "Sacra's estimate", "our illustration", "Maybank's own figure", "by our coding", "all finance apps", "after our hand-check". If short of time, use the "If running long, cut this" lines. Never cut a caveat.
 - Interviewee 2 has consented and is counted in the interview tally, but is not quoted on the poster or in the script.
-- MAE by Maybank is the local player, and it also ties the poster together: the Maybank bracket in the top payment bar, Interviewee 6's quote "on Maybank's auto-sorting", and our MAE review coding under it.
+- MAE by Maybank is the local player, and it also ties the poster together: the Maybank tile in the top payment bar, Interviewee 6's quote "on Maybank's auto-sorting", our MAE review coding under it, and the "Maybank only" chip in the gap panel.
 
 ---
 
 ## Block 1. Problem: navy band, top left (0:00 to 0:40)
 
 **Speaker:** A
-**Point at:** the big yellow 538. Then the five coloured bars and the brackets under them (MAE, TNG app, Grab, Shopee, dashed "manual" under Cash). Then the "Stakes" bars, 208 to 332.
+**Point at:** the big yellow 538. Then the five logo tiles and the brackets under them (MAE, TNG app, Grab, Shopee, dashed "manual" under Cash). Then the "Stakes" bars, 208 to 332.
 
 > Hi, we're Team MVP. Start with this number: 538. That's e-payments per Malaysian in 2025, from Bank Negara. And no app sees them all.
 > Look at this bar. Maybank, Touch 'n Go, GrabPay, ShopeePay, and cash. That's up to five places to pay, each tracked apart. That's our estimate.
@@ -65,7 +65,7 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 
 ### 3.2 Row 2b: who uses it vs who pays (2:00 to 2:45)
 
-**Point at:** the person icon (users), the card icon (who pays) and the dark price tag, then the grey evidence line. For MAE: "Maybank users" with the "free" tag, "Maybank (our inference)", then "1.2M customers in ~7 months".
+**Point at:** the person icon (users), the card icon (who pays) and the dark price tag, then the grey evidence line. For MAE: "Maybank users" with the "free" tag, "Maybank (our inference)", then "53% of e-wallet users (Ipsos '26)".
 
 > Row 2b: who uses it, and who pays.
 > Monarch: US and Canadian households. The user pays, 99.99 US dollars a year. About 500 thousand pay, Sacra estimates, out of over 1 million members.
@@ -107,14 +107,14 @@ Five blocks in the poster's reading order, with "point at" cues. Every line is c
 ## Block 5. Gap: bottom right (4:23 to 4:48)
 
 **Speaker:** A
-**Point at:** the dark "Our gap" panel: the colour bar, then Today, 2028, 2029, then "So our window is now".
+**Point at:** the dark "Our gap" panel: each logo and its chip, top to bottom (red chip = not in Malaysia, yellow = only partly), then "So Malaysian money stays split".
 
-> So here's our gap: one view of them all.
-> Today, no app joins all of these automatically. From 2028, big banks must show your other accounts. From 2029, big e-wallets too.
-> So our window is now. That's our inference.
+> So here's our gap: none of these four tracks all your money.
+> Monarch is US and Canada only. Copilot is US only. Money Lover is mostly typed in by hand. MAE sees Maybank only.
+> So Malaysian money stays split.
 > Monarch proved people pay for one view. We'll build it for how Malaysians pay. Thanks.
 
-**If running long, cut this:** "Monarch proved people pay for one view."
+**If running long, cut this:** "Monarch proved people pay for one view." (the chips carry the four checks).
 
 ---
 
@@ -142,8 +142,8 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 | 2b Users and paying customers, with evidence | Block 3.2, 2:00 to 2:45 | US$99.99/yr, ~500K pay (Sacra's estimate) of 1M+ (CEO, via Dealroom); US$95 to 109/yr, 100K+ subs, profitable (Mar 2024); free, RM99.90 lifetime, 10M+ users (listing claim); MAE free for Maybank users, Maybank pays (our inference), 53% of e-wallet users (Ipsos, Apr 2026) |
 | 2c Key feature and measurable value, strong evidence | Block 3.3, 2:45 to 3:35 | 13,000+ institutions, US$100M ARR (Dealroom); halves re-sorting (Copilot's own claim; example is our illustration); 4.5 stars from 208K ratings, "used this app for 10 years"; ~8M Tabung goals set, RM7.1M saved for cars (Maybank's own figures; no Expenses-only number) |
 | User evidence backing 2a and 2c | Block 4, 3:35 to 4:23 | 2 in 100 at day 30 (Adjust 2025, all finance apps; other samples 8 to 9%); 2,511 reviews, 12 apps; bank link 13%, price ~13% (raw 18%); 6 interviews, quotes from 4 and 6; MAE tracker reviews 30 of 41 negative (our coding) |
-| 3 Formatting / visual aids | Every block ("Point at" cues) | Speakers use each visual as they talk: payment colour bar and brackets, bankruptcy bars, 1-view chips, 2a/2b/2c row labels, value tags on each 2c number, MAE RM7.1M and ~8M, dot grid, complaint bars, timeline |
-| 4 Live presentation within time | Whole script | About 627 spoken words at 130 wpm, ends about 4:48 with a 12 s buffer; a cut line per block |
+| 3 Formatting / visual aids | Every block ("Point at" cues) | Speakers use each visual as they talk: payment logo tiles and brackets, bankruptcy bars, 1-view chips, 2a/2b/2c row labels, value tags on each 2c number, MAE RM7.1M and ~8M, dot grid, complaint bars, gap panel with each player's logo and a red or yellow chip |
+| 4 Live presentation within time | Whole script | About 626 spoken words at 130 wpm, ends about 4:48 with a 12 s buffer; a cut line per block |
 
 ---
 
@@ -182,6 +182,12 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 11. **Your review coding: how was it done?**
    We pulled the newest 20,000 MAE Google Play reviews, in English and Malay. We filtered them for the tracker and read every match by hand: 70 are really about it. Of the 41 that describe using it, 30 are negative. The top complaint is that category edits don't save (16) (`research/12-local-player-mae-vs-ryt.md:106-180`). One coder, and Play's "newest" order, not a random sample. The scripts are in `research/12-local-review-tools/`.
 
+12. **Why now? Won't the banks build one view themselves?**
+   Some will. Under Bank Negara's open finance rules, banks with over 1 million active customers must share transaction data from 1 January 2028, and banks with over 250K customers and e-wallets with over 5 million users from 1 January 2029. Those institutions must also offer a single account view in their own app (`research/11-malaysia-local.md:85-86`, `:90`). So the gap narrows for big-bank users from 2028. That gives us a window of about 1 to 2 years, and the parts banks won't cover: cash, small wallets and BNPL. The window is our inference (`research/11-malaysia-local.md:172`).
+
+13. **"Mostly typed in": doesn't Money Lover link Malaysian banks?**
+   Only as a paid add-on. Its "Banks in Malaysia" add-on costs RM9.90 on top of a RM8.90 to 12.90 monthly Linked Wallet plan, and coverage is patchy (`research/06-regional-apac.md:13`). One Malaysian reviewer: auto connection "does not record my spendings at all... Manually key in" (`research/06-regional-apac.md:41`). So most entries are typed in, which is Money Lover's own key feature: fast manual entry.
+
 ---
 
 ## Fact sources for the spoken lines (for the team, not read out)
@@ -210,4 +216,8 @@ Pick one person per block and practise once with a timer. Suggested split: A tak
 | 2,511 negative reviews, 12 apps; bank sync 13%; price 18% raw, ~13% adjusted | `research/08-user-voice-pain-points.md:7-8`, `:50-60`, `:72`, `:129` |
 | Interviewee 4 and 6 quotes; RM5 to 10/mo; 3 of 6 no need | `research/00-SYNTHESIS.md:38`, `:40`, `:42`, `:45` |
 | MAE review coding: 30 of 41 detailed tracker reviews negative | `research/12-local-player-mae-vs-ryt.md:139` |
-| No app joins them today; 2028 big banks (>1M customers); 2029 big e-wallets (>5M users); window is our inference | `research/11-malaysia-local.md:74`, `:85-86`, `:90`, `:172` |
+| Monarch is US and Canada only | `research/01-monarch-money.md:26`, `:136` |
+| Copilot is US only | `research/05-australia-local.md:9`; `research/02-copilot-money.md:170` |
+| Money Lover mostly typed in: Malaysian bank link is a paid add-on, patchy | `research/06-regional-apac.md:13`, `:41`, `:145` |
+| MAE sees Maybank only; other banks and e-wallets added by hand (StashAway) | `research/11-malaysia-local.md:13`, `:64`; `research/12-local-player-mae-vs-ryt.md:101` |
+| Q&A 12: 2028 big banks (>1M customers); 2029 banks (>250K) and big e-wallets (>5M users); single account view; window is our inference | `research/11-malaysia-local.md:85-86`, `:90`, `:172` |

@@ -27,7 +27,7 @@ Every number in `research/` cites the URL it came from. Check the file before pu
 
 ## Canvas prototype
 
-**Draft: one A3 landscape page.** Monarch Money is the selected startup. Copilot (global), Money Lover (regional) and MAE by Maybank (local) are the related players. The rubric items 1, 2, 2a, 2b and 2c are marked in the left margin. User insights (review complaints, interviews) and our gap sit along the bottom. Every number on it comes from `research/`.
+**One A3 landscape page.** Monarch Money is the selected startup. Copilot (global), Money Lover (regional) and MAE by Maybank (local) are the related players. The rubric items 1, 2, 2a, 2b and 2c are marked in the left margin. User insights (review complaints, interviews) and our gap sit along the bottom. Every number on it comes from `research/`.
 
 ## Infographic version
 
@@ -43,6 +43,8 @@ Every number in `research/` cites the URL it came from. Check the file before pu
 
 - **Players:** Monarch Money (selected), Copilot (global), Money Lover (regional) and MAE by Maybank (local). MAE's cells now rest on Maybank's own words and figures: the CEO's 2020 promise to help customers "track their spending", ~8M Tabung savings goals set in MAE (Maybank, Oct 2025), RM7.1M saved through Tabung for Car (Maybank annual report 2025) and 53% of Malaysian e-wallet users on MAE (Ipsos, Apr 2026). Ryt Bank was assessed as the alternate and not used; see `research/12-local-player-mae-vs-ryt.md`.
 - **Our review coding:** we searched 20,000 recent MAE Google Play reviews for the expense tracker and read every match by hand. Of the 41 that describe using the expense tracker, 30 are negative, mostly because category edits don't save. This backs Interviewee 6 and our gap.
+- **Our gap, player by player:** the bottom-right panel checks each of the 4 players against Malaysia. Monarch is US and Canada only, Copilot is US only (red chips: not in Malaysia), Money Lover is mostly typed in and MAE sees Maybank only (yellow chips: only partly). Sources are in the script's fact table.
+- **App logos:** each player's store icon sits beside its name, Monarch's logo is in the selected-startup card, and the five payment places in the top band are logo tiles (cash is a banknote icon).
 - **Fewer words, bigger type:** nothing under 12 pt; one big number per 2c cell, each tagged with what it measures (revenue, feature impact, satisfaction, feature use).
-- **Caveats on the sheet:** our estimates and inferences, company claims and the illustration in the Copilot cell are labelled as such, and so is the "our window is now" line in the gap panel.
+- **Caveats on the sheet:** our estimates and inferences, company claims and the illustration in the Copilot cell are labelled as such.
 - **Talk track:** `script/demo-script.md`, about 4:48 at a normal pace. It follows the poster's reading order, says each caveat out loud, and lists the research line behind every spoken fact.
