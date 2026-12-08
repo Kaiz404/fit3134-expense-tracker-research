@@ -10,14 +10,14 @@ Competitor and user research for Assessment 1 (vertical summary).
 | --- | --- |
 | `canvas/vertical-summary-A3-infographic-updated.pdf` | A3 vertical summary, updated infographic (latest; for Moodle) |
 | `canvas/vertical-summary-A3-infographic-updated.html` | Source of the updated infographic; print it to PDF at A3 landscape, no margins |
-| `script/demo-script.md` | 5-minute talk track for the updated infographic, with rubric coverage, likely marker questions and a source for every spoken fact |
+| `script/demo-script.md` | 5-minute talk track for one presenter: a key-points cheat sheet, the full script, likely marker questions and a source for every spoken fact |
 | `canvas/vertical-summary-A3-infographic.pdf` | A3 vertical summary, original infographic |
 | `canvas/vertical-summary-A3-infographic.html` | Source of the original infographic |
 | `canvas/vertical-summary-A3-canvas.pdf` | A3 vertical summary canvas prototype (the slide itself) |
 | `canvas/canvas-design.html` | Source of the canvas; print it to PDF at A3 landscape |
 | `report/index.html` | Source of the visual report (opens locally in a browser) |
 | `research/00-SYNTHESIS.md` | Text summary of everything below |
-| `research/01-12-*.md` | Cited deep dives: Monarch, Copilot, Cleo, global players, Australia, Asia-Pacific, market data, user pain points, students and Gen Z, AI-native trends, Malaysia, local player (MAE vs Ryt Bank) |
+| `research/01-15-*.md` | Cited deep dives: Monarch, Copilot, Cleo, global players, Australia, Asia-Pacific, market data, user pain points, students and Gen Z, AI-native trends, Malaysia, local player (MAE vs Ryt Bank), everyday money risk in Malaysia, willingness to pay, global framing and revenue ranking |
 | `research/12-local-review-tools/` | Scripts that collect and code MAE and Ryt Bank Play reviews (rerunnable) |
 | `research/08-user-voice-tools/` | Scripts that collect and code app reviews (rerunnable) |
 | `research/BRIEF.md` | The brief every research file followed |
@@ -39,12 +39,12 @@ Every number in `research/` cites the URL it came from. Check the file before pu
 
 ## Updated infographic
 
-`canvas/vertical-summary-A3-infographic-updated.pdf` is the version to submit. Same layout as the infographic above, checked line by line against `research/`.
+`canvas/vertical-summary-A3-infographic-updated.pdf` is the version to submit. Every number on it is checked against `research/`.
 
-- **Players:** Monarch Money (selected), Copilot (global), Money Lover (regional) and MAE by Maybank (local). MAE's cells now rest on Maybank's own words and figures: the CEO's 2020 promise to help customers "track their spending", ~8M Tabung savings goals set in MAE (Maybank, Oct 2025), RM7.1M saved through Tabung for Car (Maybank annual report 2025) and 53% of Malaysian e-wallet users on MAE (Ipsos, Apr 2026). Ryt Bank was assessed as the alternate and not used; see `research/12-local-player-mae-vs-ryt.md`.
-- **Our review coding:** we searched 20,000 recent MAE Google Play reviews for the expense tracker and read every match by hand. Of the 41 that describe using the expense tracker, 30 are negative, mostly because category edits don't save. This backs Interviewee 6 and our gap.
-- **Our gap, player by player:** the bottom-right panel checks each of the 4 players against Malaysia. Monarch is US and Canada only, Copilot is US only (red chips: not in Malaysia), Money Lover is mostly typed in and MAE sees Maybank only (yellow chips: only partly). Sources are in the script's fact table.
-- **App logos:** each player's store icon sits beside its name, Monarch's logo is in the selected-startup card, and the five payment places in the top band are logo tiles (cash is a banknote icon).
-- **Fewer words, bigger type:** nothing under 12 pt; one big number per 2c cell, each tagged with what it measures (revenue, feature impact, satisfaction, feature use).
-- **Caveats on the sheet:** our estimates and inferences, company claims and the illustration in the Copilot cell are labelled as such.
-- **Talk track:** `script/demo-script.md`, about 4:48 at a normal pace. It follows the poster's reading order, says each caveat out loud, and lists the research line behind every spoken fact.
+- **Problem (top left):** 538 e-payments per Malaysian (BNM, 2025). Digital payers use e-wallets (81%), transfers (70%) and debit cards (56%) (Ipsos, 2026), so each app sees one slice. "Tapping hides the cost. Split apps hide the total.": 31% are likely to spend more online than in a shop, and 26% sometimes or always run short of money (BNM FCI survey 2024). The two are separate findings, never cause and effect. See `research/13-malaysia-everyday-risk.md`.
+- **Players:** Monarch Money (selected), Copilot (global category leader, #4 top-grossing US finance app, Dec 2026), Money Lover (regional, built in Hanoi) and MAE by Maybank (local). See `research/15-global-framing-copilot-mae.md` for the "global" framing and a revenue ranking of alternatives.
+- **Rows 2a to 2c:** each problem and fix has a short proof chip; each player's users and payers have one evidence line; each key feature has one big number tagged with what it measures (revenue, feature impact, users, app users). MAE's feature is its auto-sorted Expenses tracker; Maybank publishes no tracker-only number, so its value is the share of e-wallet users on the app (Ipsos), tagged as such.
+- **User evidence (bottom row):** 42% of Malaysians have started tracking their spending more carefully (UOB, 2025); 1 in 8 bad reviews of 12 mostly US and Australian trackers cite a broken bank link; our 6 interviews; 30 of 41 detailed MAE tracker reviews negative (our count).
+- **Our gap:** no app tracks all of a Malaysian's money. Monarch US and Canada only, Copilot US only, Money Lover mostly typed in, MAE Maybank only.
+- **Caveats on the sheet:** company figures, estimates, listing claims, our read, our translation and our illustration are labelled.
+- **Talk track:** `script/demo-script.md`, for one presenter, about 4:40. It opens with a question, keeps most figures on the poster rather than in speech, and has a cheat sheet for speaking freely.
