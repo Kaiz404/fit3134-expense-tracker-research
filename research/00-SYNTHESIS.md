@@ -1,6 +1,6 @@
 # Synthesis: expense-tracking vertical (FIT3134 Assessment 1)
 
-Compiled 7 Dec 2026 from research files 01-11 in this folder and six survey interviews (Surveys/).
+Compiled 7 Dec 2026 from research files 01-12 in this folder and six survey interviews (Surveys/).
 Every number below is cited in the source file named in brackets. Open that file for the URL before
 putting a number on the slide.
 
@@ -58,9 +58,9 @@ Why Monarch: strongest numbers for criterion 2c, a clean founder story (Mint's f
 |---|---|---|---|---|
 | Global | Monarch (US) [01] | Accounts scattered across institutions; Mint died. Aggregates all accounts, subscription-only, no ads | Users: households and couples; payer: same user, US$99.99/yr, partner free | All-accounts dashboard: ~$100M ARR, 1M+ members (Oct 2026); subscribers 20x in the year after Mint's shutdown notice; 4.9 iOS from 122K ratings |
 | Regional | Money Lover (Vietnam) [06] | Founder couldn't find a phone tool to log daily expenses. Fast manual entry plus wallets plus optional bank linking | Mass-market SEA smartphone users; payers buy premium/linking (RM99.90 lifetime; linking RM8.90-12.90/mo) | Fast entry plus predictive budgets: "10M+ users", 8.9M Play installs, 4.5 from 208K; Asia's first card-linking PFM. Weak spot: paid sync breaks, "lifetime" revoked |
-| Local | MAE by Maybank, Expenses feature [11] | Maybank customers want to see spend. Auto-categorised spend summary in the bank app | Users: Maybank customers incl. students; payer: none (bank funds it to retain deposits) | Reach: 14.0M Play installs, 4.27 from 126K; used by 44% of e-wallet users (Ipsos Dec 2025). No engagement figure published. Weakness: Maybank-only, categories can't be edited |
+| Local | MAE by Maybank, Expenses feature [11] | Maybank customers want to see spend. Auto-categorised spend summary in the bank app | Users: Maybank customers incl. students; payer: none (bank funds it to retain deposits) | Reach: 14.0M Play installs, 4.27 from 126K; used by 53% of e-wallet users (Ipsos Apr 2026, up from 44% in Dec 2025). No Expenses-only figure published; Tabung goal savings: ~8M created (Maybank, Oct 2025) [12]. Weakness: Maybank-only, categories can't be edited |
 
-Alternates: Ryt Bank for local (1.2M customers in ~7 months, Ryt AI users return ~2x) [11]; Cleo for global if the pitch leans on personality and Gen Z [03]; Copilot for global if the pitch leans on categorisation [02].
+Alternates: Ryt Bank for local (1.2M customers in ~7 months, Ryt AI users return ~2x) [11]; Cleo for global if the pitch leans on personality and Gen Z [03]; Copilot for global if the pitch leans on categorisation [02]. MAE vs Ryt in depth (Tabung numbers, our review coding, why MAE stays local): [12].
 
 ## 5. White space for your solution (ranked by evidence strength)
 
